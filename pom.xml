@@ -6,12 +6,12 @@
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
 		<version>3.5.5</version>
-		<relativePath/> <!-- lookup parent from repository -->
+		<relativePath/>
 	</parent>
 	<groupId>dev.petcaredb</groupId>
 	<artifactId>petcaredb</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>petcaredb</name>
+	<name>PetCareDB</name>
 	<description>PetCareDB is an open-source API that provides structured and reliable data about pets, designed for developers who want to integrate pet-related information into their applications.</description>
 	<url/>
 	<licenses>
